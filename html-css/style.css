@@ -135,12 +135,21 @@ ul {
   .right-bottom-rectangle {
     display: none;
   }
+  .human {
+    display: none;
+  }
+  .oval {
+    display: none;
+  }
+  .left-top-rectangle {
+    display: none;
+  }
   .header-menu {
     display: none;
   }
   .Firstview {
     position: relative;
-    margin-top: 400px;
+    padding-top: 20px;
   }
   .FV-btn {
     width: fit-content;
@@ -149,11 +158,13 @@ ul {
   }
   .no1 {
     width: 100px;
-    margin-top: 200px;
+    margin-top: 0px;
     left: 400px;
   }
-  .human {
-    left: -280px;
+  .FV-mobile {
+    width: 100%;
+    position: relative;
+    z-index: -1;
   }
 }
 
@@ -166,10 +177,16 @@ ul {
     min-width: 1024px;
     padding-left: 10px;
   }
+  .FV-mobile {
+    display: none;
+  }
 }
 
 @media only screen and (min-width: 1025px) {/*PC*/
   .header-humburger {
+    display: none;
+  }
+  .FV-mobile {
     display: none;
   }
 }
